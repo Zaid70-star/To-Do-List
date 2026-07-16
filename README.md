@@ -13,7 +13,7 @@ A simple and responsive To-Do List application built using **HTML**, **CSS**, an
 - 🚫 Prevent empty tasks using `trim()`
 - 🎨 Clean and responsive UI
 - ⚡ Event Delegation for better performance
-
+-  Update to do with using local storage functionality
 ---
 
 ## 🛠️ Technologies Used
